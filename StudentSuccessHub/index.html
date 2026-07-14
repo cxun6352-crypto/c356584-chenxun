@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Success Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<h1>🎓 Student Success Hub</h1>
+
+<p>
+Helping students make better study decisions.
+</p >
+
+<nav>
+
+<a href=" ">Home</a >
+
+<a href="#tips">Study Tips</a >
+
+<a href="#story">Story</a >
+
+<a href="#chat">Chatbot</a >
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h2>Should You Skip Class?</h2>
+
+<p>
+
+This website is based on an interactive story.
+
+Every decision you make affects your future.
+
+Attend class...
+
+or skip class?
+
+The choice is yours.
+
+</p >
+
+<div class="buttons">
+
+<button onclick="skipClass()">
+
+😴 Skip Class
+
+</button>
+
+<button onclick="attendClass()">
+
+📚 Attend Class
+
+</button>
+
+</div>
+
+<div id="result">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="tips">
+
+<div class="container">
+
+<h2>Study Tips</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>📚 Attend Class</h3>
+
+<p>
+
+Regular attendance helps you understand lectures and complete assignments successfully.
+
+</p >
+
+</div>
+
+<div class="card">
+
+<h3>📝 Finish Assignments</h3>
+
+<p>
+
+Complete your assignments before the deadline.
+
+Don't wait until the last minute.
+
+</p >
+
+</div>
+
+<div class="card">
+
+<h3>⏰ Time Management</h3>
+
+<p>
+
+Create a weekly study schedule.
+
+Study a little every day.
+
+</p >
+
+</div>
+
+<div class="card">
+
+<h3>🎯 Stay Motivated</h3>
+
+<p>
+
+Set realistic goals and reward yourself after completing your work.
+
+</p >
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="story">
+
+<div class="container">
+
+<h2>🎮 Interactive Story</h2>
+
+<p>
+This chatbot is based on my previous Interactive Story assignment.
+
+In the story, students choose whether to attend class or skip class.
+
+Their choices lead to different endings.
+
+You can play the story below before chatting with the Student Success Bot.
+</p >
+
+<iframe
+src="https://cxun6352-crypto.github.io/interactive/"
+width="100%"
+height="700"
+style="
+border:none;
+border-radius:12px;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+">
+</iframe>
+
+</div>
+
+</section>
+
+<section id="chat">
+
+<div class="container">
+
+<h2>Student Success Chatbot</h2>
+
+<div id="chatbox">
+
+<div class="bot">
+
+Hello!
+
+I'm Student Success Bot.
+
+Ask me about:
+
+Attendance
+
+Assignments
+
+Exams
+
+Graduation
+
+</div>
+
+</div>
+
+<div class="chat-input">
+
+<input
+type="text"
+id="userInput"
+placeholder="Type your question..."
+>
+
+<button onclick="sendMessage()">
+
+Send
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+Student Success Hub © 2026
+
+</p >
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
